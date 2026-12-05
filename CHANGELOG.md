@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.9
+
+Changes:
+
+- Widen the Linux update window so its notes wrap less.
+- Open only web links in the Linux update notes.
+
 ## 1.0.8
 
 Changes:
